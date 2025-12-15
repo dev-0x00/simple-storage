@@ -1,0 +1,127 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "_listOfsimpleStore",
+				"outputs": [
+					{
+						"internalType": "contract SimpleStore",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "createSimpleStoreContract",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_addressIndex",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_userNumber",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_userName",
+						"type": "string"
+					}
+				],
+				"name": "sFStoreUserInfo",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_addressIndex",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_userName",
+						"type": "string"
+					}
+				],
+				"name": "sFget",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"DeployFromContract.sol": "StoreFactory"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"DeployFromContract.sol": {
+			"keccak256": "0xae1383cc0889f33436c28ae9ef562f8e766b8edba0ad6f632106c915d4bede7a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://78a88537200f8af96f0207c0649185198025a875348278b9c7c3489716305be9",
+				"dweb:/ipfs/QmaB56q5dXHJJhpksoq6ptmiCEiMEZqdziHQkvHusxzV5g"
+			]
+		},
+		"SimpleStore.sol": {
+			"keccak256": "0x0765a9b36232d603d7954df096cc8bde8dd6f47462cb1c54b9d50c224cf03167",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://dd0914eeaeb5e1cfe8bd9989b672a90d2aafad78f553554053a9e206fc0b3759",
+				"dweb:/ipfs/QmckF1H7goCn8qekhD7Z71fydqTTWDpztHzJxZ9mxRZNZ1"
+			]
+		}
+	},
+	"version": 1
+}
